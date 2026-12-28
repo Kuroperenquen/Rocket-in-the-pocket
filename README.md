@@ -15,7 +15,7 @@ I started this project because I wanted to learn about rocketry through practica
 
 Rather than only studying how rockets work, I wanted to design one myself, understand its components and use simulation software to evaluate the design.
 
-[Add a few sentences about what you personally found most interesting or challenging during the project.]
+Also I couldnt participate in event and rocket programs like CANSAT from EU or in club events so I instead designed this rocket so I can test it on my own without the use of any external event.
 
 ## Design
 
@@ -41,38 +41,22 @@ The design consists of separate mechanical components:
 
 <img width="1540" height="1027" alt="Captura de pantalla 2026-12-27 180331" src="https://github.com/user-attachments/assets/de8cc991-3581-428d-a9c7-85656d012321" />
 
+## How I designed it
 
-## Design Specifications
+It consisted of the following steps:
 
-The following values are obtained from the OpenRocket simulation and represent simulated results, not actual flight measurements.
+1. I designed the rocket and configured its components in OpenRocket.
+2. Setting up the motor and running the math simulations.
+3. Exporting the 3D models as OBJ files.
+4. Importing the models into Bambu Studio.
+5. Prepared the components for 3D printing.
+6. Saved the prepared printing project as a 3MF file.
 
-| Specification | Value |
-|---|---:|
-| Total length | 34 cm |
-| Maximum diameter | 3.5 cm |
-| Mass without motor | 146 g |
-| Mass with motor | 166 g |
-| Configured motor | C6-5 |
-| Simulated apogee | 114 m |
-| Simulated maximum velocity | 42.5 m/s |
-| Simulated stability | 1.37 calibers |
-
-## Design and Manufacturing Process
-
-The development workflow consisted of the following steps:
-
-1. Designing the rocket and configuring its components in OpenRocket.
-2. Setting up the motor and running flight simulations.
-3. Exporting the 3D geometry as OBJ files.
-4. Importing the exported models into Bambu Studio.
-5. Preparing the components for 3D printing.
-6. Saving the prepared printing project as a 3MF file.
-
-The intended printing material is PLA.
+The material for printing the cad is PLA.
 
 ## Recovery System
 
-The design includes a recovery system intended to help the rocket return after flight.
+The design includes a parachute intended to help the rocket return after flight.
 
 The physical parachute and its compatibility with the final design still need to be verified before any launch. The simulation configuration should not be considered proof that the physical recovery system has been validated.
 
@@ -81,3 +65,6 @@ The physical parachute and its compatibility with the final design still need to
 I used AI as an assistance tool during this project for technical explanations, troubleshooting, learning support and documentation assistance.
 
 The design, engineering decisions and project development were carried out by me.
+
+## BEWARE
+For testing the rocket both the motors or the rocket itself you need to see the regulations of you country most of them only ask to go to an specialized club or to an open area if its below certain power like below H class please before doing anything reed the laws of you country about the use of pyrotecnia or rockets.
