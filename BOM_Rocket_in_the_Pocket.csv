@@ -1,0 +1,14 @@
+﻿Component,Quantity,Manufacturer_or_Source,Product_or_Source_Link,Material,Unit_Price_EUR,Owned,Category
+Rocket body,1,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed part
+Nose cone,1,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed part
+Trapezoidal fin set,4,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed part
+Motor block / motor mount,1,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed part
+Centering rings,2,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed part
+Motor retainer,1,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed / mechanical part
+Launch guide support,1,Designed by project author,https://github.com/Kuroperenquen/Rocket-in-the-pocket/tree/main/CAD,PLA,,Yes,3D printed part
+Recovery cord / attachment strap,1,LMR technology,https://www.sierrafoxhobbies.com/es/2487-paracaidas-xchute-450.html,,,No,Recovery hardware
+Klima C6-5 rocket motor,1,Klima,https://www.sierrafoxhobbies.com/es/1392-motores-klima-c6-5.html,,25.50,Yes,Commercial component
+Ignition wadding (Large),1,Klima,https://www.sierrafoxhobbies.com/es/471-guata-ignifuga-grande-klima.html,,3.00,Yes,Consumable
+Parachute,1,LMR technology,https://www.sierrafoxhobbies.com/es/2487-paracaidas-xchute-450.html,,20.90,No,Recovery hardware
+PLA filament,As required,Elegoo or any renowed suplier,https://eu.elegoo.com/es-es/collections/pla-filaments,PLA,14,Yes,Raw material
+9V Launcher controller,1,Klima,https://www.sierrafoxhobbies.com/es/1592-controlador-de-lanzamiento-klima-de-9-voltios.html,,20.90,Yes,Launch controller
