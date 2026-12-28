@@ -36,11 +36,13 @@ The design consists of separate mechanical components:
 
 ### OpenRocket Design
 
-[Insert your OpenRocket screenshots here.]
+<img width="2557" height="1380" alt="Captura de pantalla 2026-12-27 180350" src="https://github.com/user-attachments/assets/4c1672ee-1203-4566-aaad-37d9b9a76fee" />
+
 
 ### 3D Models and Printing Preparation
 
-[Insert your Bambu Studio screenshots here.]
+<img width="1540" height="1027" alt="Captura de pantalla 2026-12-27 180331" src="https://github.com/user-attachments/assets/de8cc991-3581-428d-a9c7-85656d012321" />
+
 
 ## Design Specifications
 
@@ -75,31 +77,6 @@ The intended printing material is PLA.
 The design includes a recovery system intended to help the rocket return after flight.
 
 The physical parachute and its compatibility with the final design still need to be verified before any launch. The simulation configuration should not be considered proof that the physical recovery system has been validated.
-
-## Repository Contents
-
-| File or Folder | Description |
-|---|---|
-| `Rocket in the pocket.ork` | Original OpenRocket design and simulation file. |
-| `CAD/` | Exported OBJ geometry and 3MF printing files. |
-| `BOM_Rocket_in_the_Pocket.csv` | Bill of Materials with components, suppliers and prices. |
-| `README.md` | Project description and documentation. |
-
-## Current Status
-
-The digital design, simulation and 3D-printing preparation have been completed.
-
-Physical assembly, component compatibility and recovery-system validation remain to be completed.
-
-The project does not currently include an electronic system, PCB or firmware.
-
-## Future Improvements
-
-- Manufacture and assemble the rocket.
-- Verify the fit of the individual components.
-- Validate the physical recovery system.
-- Compare simulation results with real measurements after testing.
-- Explore additional aerospace and rocketry projects.
 
 ## Use of AI
 
