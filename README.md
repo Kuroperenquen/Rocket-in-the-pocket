@@ -62,9 +62,7 @@ The physical parachute and its compatibility with the final design still need to
 
 ## Use of AI
 
-I used AI as an assistance tool during this project for technical explanations, troubleshooting, learning support and documentation assistance.
-
-The design, engineering decisions and project development were carried out by me.
+I used AI as an assistance tool mostly for troubleshooting and inicial learning of the software the export, design, materials, and explanations are all mine.
 
 ## BEWARE
 For testing the rocket both the motors or the rocket itself you need to see the regulations of you country most of them only ask to go to an specialized club or to an open area if its below certain power like below H class please before doing anything reed the laws of you country about the use of pyrotecnia or rockets.
