@@ -34,12 +34,12 @@ The design consists of separate mechanical components:
 
 ### OpenRocket Design
 
-![Bambu Studio Slicer](Images/Bambu%20studio%20Rocket%20slicer.png)
+![Rocket 3D Render](Images/Render%20of%20the%20rocket.png)
 
 
 ### 3D Models and Printing Preparation
 
-![Rocket 3D Render](Images/Render%20of%20the%20rocket.png)
+![Bambu Studio Slicer](Images/Bambu%20studio%20Rocket%20slicer.png)
 
 ## How I designed it
 
